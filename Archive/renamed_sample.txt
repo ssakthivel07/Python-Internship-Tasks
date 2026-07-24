@@ -1,0 +1,2 @@
+Hello! This is a line inside our text file.
+Python makes file handling simple.
